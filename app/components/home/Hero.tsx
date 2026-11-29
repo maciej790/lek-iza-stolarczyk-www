@@ -1,7 +1,12 @@
 import Image from "next/image";
-import Link from "next/link";
-import { CalendarDays, CircleDollarSign, FileText, MapPin } from "lucide";
+import {
+  CalendarDays,
+  CircleDollarSign,
+  FileText,
+  MapPin,
+} from "lucide";
 import { createElement } from "react";
+import PopupButton from "../ui/PopupButton";
 
 type IconNode = typeof CalendarDays;
 
@@ -63,16 +68,16 @@ export default function Hero() {
         </div>
 
         <div className="flex items-center gap-2 font-inter text-xs md:gap-4 md:text-sm">
-          <Link
-            href="#kontakt"
+          <PopupButton
+            popup="appointment"
             className="flex h-9 items-center gap-2 rounded-full bg-sage px-3 font-medium text-white transition-colors hover:bg-deep-green md:h-10 md:px-4"
           >
             <LucideIcon icon={CalendarDays} className="h-5 w-5 md:h-6 md:w-6" />
             <span>Umów wizytę</span>
-          </Link>
+          </PopupButton>
 
-          <Link
-            href="#cennik"
+          <PopupButton
+            popup="price"
             className="flex h-9 min-w-36 items-center gap-2 rounded-full bg-pale-sage px-3 font-medium text-sage transition-colors hover:bg-mint md:h-10 md:px-4"
           >
             <span className="relative flex h-5 w-5 items-center justify-center md:h-6 md:w-6">
@@ -86,17 +91,12 @@ export default function Hero() {
               />
             </span>
             <span>Cennik</span>
-          </Link>
+          </PopupButton>
 
-          <a
-            href="https://maps.google.com/?q=Jelenia+G%C3%B3ra"
-            target="_blank"
-            rel="noreferrer"
-            className="flex items-center gap-1 px-1 font-medium text-sage transition-colors hover:text-deep-green md:gap-2 md:px-2"
-          >
+          <span className="flex items-center gap-1 px-1 font-medium text-sage md:gap-2 md:px-2">
             <LucideIcon icon={MapPin} className="h-5 w-5 md:h-6 md:w-6" />
             <span>Jelenia Góra</span>
-          </a>
+          </span>
         </div>
       </div>
     </section>

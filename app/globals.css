@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 :root {
+  --background: #ffffff;
+  --foreground: #263633;
   --color-white: #ffffff;       /* 79 */
   --color-deep-green: #263633;  /* 60 */
   --color-sage: #536b60;        /* 53 */
@@ -28,15 +30,79 @@
   --font-serif: var(--font-lora-next);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-inter-next), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.scroll-reveal {
+  position: relative;
+  isolation: isolate;
+  background-color: #ffffff;
+}
+
+.scroll-reveal::before {
+  position: absolute;
+  z-index: 100;
+  inset: 0;
+  background-color: #ffffff;
+  content: "";
+  opacity: 1;
+  pointer-events: none;
+  transition: opacity 2400ms ease-in-out;
+}
+
+.scroll-reveal.is-revealed::before {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal::before {
+    display: none;
+    transition: none;
+  }
+}
+
+@keyframes popup-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.opinion-track {
+  --opinion-card-width: min(76%, 26rem);
+}
+
+.opinion-carousel::before,
+.opinion-carousel::after {
+  content: "";
+  flex: 0 0 max(0px, calc((100% - var(--opinion-card-width)) / 2));
+}
+
+.opinion-card {
+  flex: 0 0 var(--opinion-card-width);
+  width: var(--opinion-card-width);
+}
+
+@media (min-width: 48rem) {
+  .opinion-track {
+    --opinion-card-width: min(46%, 34rem);
+  }
 }

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { MapPin, Phone } from "lucide";
 import { createElement } from "react";
 
@@ -24,51 +25,62 @@ function LucideIcon({ icon }: { icon: IconNode }) {
 
 export default function Footer() {
   return (
-    <footer className="mt-auto bg-deep-green text-white">
-      <div className="w-full px-32 py-8 md:py-9">
-        <div className="grid gap-8 md:grid-cols-[1fr_auto]">
-          <div>
+    <footer className="relative mt-auto overflow-hidden bg-deep-green text-white">
+      <div className="relative w-full px-32 pt-7 text-left md:pt-7">
+        <div className="grid gap-7 pb-7 md:grid-cols-[1.15fr_0.85fr_0.8fr] md:gap-0">
+          <div className="md:pr-8">
             <p className="font-lora text-xl leading-tight text-sand md:text-2xl">
               Lek. Izabela Stolarczyk
             </p>
             <p className="mt-1.5 font-inter text-xs uppercase tracking-[0.18em] text-white">
               Gabinet neurologiczny
             </p>
-            <p className="mt-4 font-inter text-xs text-white md:text-sm">
+            <p className="mt-4 max-w-xs font-inter text-xs text-white md:text-sm">
               Indywidualne podejście i profesjonalna opieka neurologiczna.
             </p>
           </div>
 
-          <div className="md:min-w-36">
+          <div className="border-t border-white/35 pt-5 md:border-l md:border-t-0 md:px-10 md:pt-0">
             <h2 className="font-lora text-xl leading-tight text-sand md:text-2xl">
               Kontakt
             </h2>
             <div className="mt-3 space-y-2 font-inter text-xs text-white md:text-sm">
               <a
-                href="tel:+48123456789"
+                href="tel:+48667390831"
                 className="flex items-center gap-2 transition-colors hover:text-sand"
               >
                 <LucideIcon icon={Phone} />
-                <span>+48 123 456 789</span>
+                <span>667 390 831 (komórka)</span>
               </a>
               <a
-                href="https://maps.google.com/?q=Jelenia+G%C3%B3ra"
+                href="https://www.google.com/maps/search/?api=1&query=ul.+Pi%C5%82sudskiego+35%2C+58-500+Jelenia+G%C3%B3ra"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-start gap-2 transition-colors hover:text-sand"
               >
                 <LucideIcon icon={MapPin} />
                 <span>
-                  Jelenia Góra
+                  ul. Piłsudskiego 35
                   <br />
-                  ul. Nazwa ulicy, numer
+                  58-500 Jelenia Góra
                 </span>
               </a>
             </div>
           </div>
+
+          <div className="hidden items-center border-l border-white/35 md:flex md:pl-10">
+            <Image
+              src="/brain.png"
+              alt=""
+              aria-hidden="true"
+              width={240}
+              height={240}
+              className="h-36 w-36 object-contain opacity-75"
+            />
+          </div>
         </div>
 
-        <div className="mt-7 border-t border-white/10 pt-4 md:mt-8">
+        <div className="border-t border-white/35 py-3">
           <p className="font-inter text-xs text-white/60">
             © 2026 Izabela Stolarczyk. Wszelkie prawa zastrzeżone.
           </p>

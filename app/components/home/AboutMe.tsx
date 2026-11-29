@@ -10,7 +10,7 @@ export default function AboutMe() {
       <div className="mx-auto grid max-w-6xl gap-8 px-6 py-12 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.3fr)] md:items-start md:gap-12 md:px-10 md:py-16 lg:gap-14 lg:py-20">
         <div className="relative mx-auto aspect-square w-full max-w-sm overflow-hidden rounded-[1.75rem] md:mx-0 md:max-w-none">
           <Image
-            src="/lekarka.png"
+            src="/acaf21f0-abfc-4d76-90f9-42b51e9a2f58.png"
             alt="Lekarka Izabela Stolarczyk"
             fill
             sizes="(min-width: 768px) 36vw, 90vw"

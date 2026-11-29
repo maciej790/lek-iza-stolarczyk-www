@@ -26,7 +26,7 @@ function LucideIcon({ icon }: { icon: IconNode }) {
 export default function Footer() {
   return (
     <footer className="relative mt-auto overflow-hidden bg-deep-green text-white">
-      <div className="relative w-full px-32 pt-7 text-left md:pt-7">
+      <div className="relative w-full px-6 pt-7 text-left md:px-12 md:pt-7 lg:px-32">
         <div className="grid gap-7 pb-7 md:grid-cols-[1.15fr_0.85fr_0.8fr] md:gap-0">
           <div className="md:pr-8">
             <p className="font-lora text-xl leading-tight text-sand md:text-2xl">

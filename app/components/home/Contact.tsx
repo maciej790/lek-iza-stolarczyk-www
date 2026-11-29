@@ -41,7 +41,7 @@ export default function Contact() {
       aria-labelledby="contact-heading"
       className="relative isolate overflow-hidden bg-mint text-deep-green"
     >
-      <div className="mx-auto grid w-full max-w-[1440px] items-center gap-8 px-6 py-12 md:grid-cols-[1.05fr_0.95fr] md:gap-12 md:px-12 md:py-16 lg:gap-20 lg:px-32 lg:py-20">
+      <div className="grid w-full items-center gap-8 px-6 py-12 md:grid-cols-[1.05fr_0.95fr] md:gap-12 md:px-12 md:py-16 lg:gap-20 lg:px-32 lg:py-20">
         <div>
           <p className="inline-flex rounded-full border border-sage/25 bg-white/70 px-3 py-1 font-inter text-xs font-medium uppercase tracking-[0.2em] text-sage md:text-sm">
             Umów wizytę

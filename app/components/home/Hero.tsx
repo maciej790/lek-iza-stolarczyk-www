@@ -50,7 +50,7 @@ export default function Hero() {
         className="object-cover"
       />
 
-      <div className="absolute inset-0 flex flex-col justify-start gap-8 px-32 pt-6 pb-6 text-deep-green md:gap-10 md:px-32 md:pt-8 md:pb-8 lg:px-32 lg:pt-24">
+      <div className="absolute inset-0 flex flex-col justify-center gap-8 px-32 py-6 text-deep-green md:gap-10 md:px-32 md:py-8 lg:px-32">
         <div>
           <h1
             id="hero-heading"

@@ -41,7 +41,7 @@ export default function Contact() {
       aria-labelledby="contact-heading"
       className="relative isolate overflow-hidden bg-mint text-deep-green"
     >
-      <div className="grid w-full items-center gap-8 px-6 py-12 md:grid-cols-[1.05fr_0.95fr] md:gap-12 md:px-12 md:py-16 lg:gap-20 lg:px-32 lg:py-20">
+      <div className="relative z-10 grid w-full items-center gap-8 px-6 py-12 md:grid-cols-[1.05fr_0.95fr] md:gap-12 md:px-12 md:py-16 lg:gap-20 lg:px-32 lg:py-20">
         <div>
           <p className="inline-flex rounded-full border border-sage/25 bg-white/70 px-3 py-1 font-inter text-xs font-medium uppercase tracking-[0.2em] text-sage md:text-sm">
             Umów wizytę
@@ -111,7 +111,7 @@ export default function Contact() {
         aria-hidden="true"
         width={335}
         height={463}
-        className="pointer-events-none absolute right-0 top-1/2 z-20 hidden w-[335px] max-w-none -translate-y-1/2 object-contain opacity-90 md:block"
+        className="pointer-events-none absolute bottom-0 right-0 z-20 w-36 max-w-none object-contain opacity-80 sm:w-40 md:bottom-auto md:top-1/2 md:w-[335px] md:-translate-y-1/2 md:opacity-90"
       />
     </section>
   );

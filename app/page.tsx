@@ -25,7 +25,7 @@ export default function Home() {
             aria-hidden="true"
             width={1070}
             height={1470}
-            className="pointer-events-none absolute top-[30%] z-10 hidden h-[50%] max-h-[48rem] w-auto max-w-none object-contain object-left-top md:block"
+            className="pointer-events-none absolute left-0 top-[40%] z-10 h-40 w-auto max-w-none object-contain object-left-top md:top-[30%] md:h-[50%] md:max-h-[48rem]"
           />
         </div>
       </ScrollReveal>

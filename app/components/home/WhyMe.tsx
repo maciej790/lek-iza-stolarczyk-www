@@ -68,7 +68,11 @@ export default function WhyMe() {
           {benefits.map(({ label, icon }, index) => (
             <li
               key={label}
-              className={`flex flex-col items-center px-3 py-5 text-center md:px-5 md:py-0 ${
+              className={`flex flex-col items-center border-sage/30 px-3 py-5 text-center ${
+                index % 2 === 1 ? "border-l" : ""
+              } ${
+                index > 1 ? "border-t" : ""
+              } md:border-0 md:px-5 md:py-0 ${
                 index > 0 ? "md:border-l-2 md:border-sage/40" : ""
               }`}
             >

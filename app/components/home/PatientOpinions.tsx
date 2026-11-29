@@ -175,7 +175,7 @@ export default function PatientOpinions() {
           setIsFocused(false);
         }
       }}
-      className="overflow-hidden bg-white text-deep-green"
+      className="relative isolate overflow-hidden bg-white text-deep-green"
     >
       <div className="mx-auto max-w-6xl px-6 py-12 md:px-10 md:py-16 lg:py-20">
         <header className="text-center">
